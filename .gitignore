@@ -1,0 +1,6 @@
+*.o
+*.exe
+*.out
+*/a.out
+*/child_mmap
+*/parent_mmap
